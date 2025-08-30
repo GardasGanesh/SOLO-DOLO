@@ -1,0 +1,11 @@
+{
+  "users": {
+    "ganesh@gmail.com": {
+      "email": "ganesh@gmail.com",
+      "full_name": "ganesh",
+      "password": "6fb2296c0f549d994534bdd42ed3220506d9ba8bc41b2bacf7b439735f8b1659",
+      "salt": "28bf3b4922653d015f8b5ec42ddf329e",
+      "created_at": 1756387345
+    }
+  }
+}
